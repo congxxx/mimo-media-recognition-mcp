@@ -1,3 +1,5 @@
+
+
 # MIMO Media Recognition MCP Server
 
 [English](#english) | [中文](#中文)
@@ -20,6 +22,8 @@ A Model Context Protocol (MCP) server that enables AI assistants to understand a
 - **Robust Error Handling**: Comprehensive input validation and retry mechanisms
 
 ### Installation
+
+Requires Python 3.10 or later.
 
 #### Option 1: Install from Source
 
